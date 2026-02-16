@@ -1,0 +1,11 @@
+id,review_text,sentiment,sentiment_score,timestamp
+1,This is a fantastic product. Highly recommended!,POSITIVE,0.9998824596405029,2026-02-16 14:40:59
+2,I'm very disappointed with the quality. Would not buy again.,NEGATIVE,0.9997448325157166,2026-02-16 14:40:59
+3,"It's okay, not great but not terrible either.",POSITIVE,0.9926832318305969,2026-02-16 14:40:59
+4,Absolutely love it! Will buy again for sure.,POSITIVE,0.9998854398727417,2026-02-16 14:40:59
+5,Terrible customer service. Never shopping here again.,NEGATIVE,0.9995242357254028,2026-02-16 14:40:59
+6,The product exceeded my expectations. Amazing quality!,POSITIVE,0.9998794794082642,2026-02-16 14:40:59
+7,Waste of money. Don't bother buying this.,NEGATIVE,0.9997865557670593,2026-02-16 14:40:59
+8,Pretty good for the price. Happy with my purchase.,POSITIVE,0.9998700618743896,2026-02-16 14:40:59
+9,Not what I expected but it works fine.,POSITIVE,0.9998227953910828,2026-02-16 14:40:59
+10,Best purchase I've made this year! Highly satisfied.,POSITIVE,0.999824583530426,2026-02-16 14:40:59
